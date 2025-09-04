@@ -1,0 +1,26 @@
+# 核心库
+torch
+transformers>=4.40.0
+datasets
+peft>=0.10.0
+accelerate
+bitsandbytes
+scipy
+
+# 训练加速与推理优化
+flash-attn
+vllm
+
+# 评估
+evaluate
+rouge_score
+sacrebleu
+codebleu
+
+# API 部署
+fastapi
+uvicorn
+sse-starlette
+
+# Hugging Face Hub
+huggingface_hub
